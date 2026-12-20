@@ -9,6 +9,10 @@ page_class: publications-page
 
 ## 2026:
 
+### [A comprehensive map of the sequence basis of transcription initiation in humans](https://doi.org/10.64898/2026.10.29.762743)
+Adam Y. He\*, Claire Tian, __Chang M. Yun__, Anshul Kundaje^.<br>
+[_bioRxiv_, October 2026](https://doi.org/10.64898/2026.10.29.762743).
+
 ### [A unified lexicon of predictive DNA sequence motifs from ENCODE transcription factor binding and chromatin accessibility assays](https://doi.org/10.5281/zenodo.17123347)
 __Chang M. Yun\*__, Salil Deshpande\*, Vivekanandan Ramalingam\*, Vivian Hecht\*, Aman Patel\*, Anusri Pampari\*, Selin Jessa, Ryan Zhao, Austin Wang, Anshul Kundaje^.<br>
 [_Zenodo_, August 2026](https://doi.org/10.5281/zenodo.17123347).
